@@ -1,0 +1,7 @@
+# Pipeline Configuration
+pipeline:
+  name: "sales-data-pipeline"
+  version: "1.0.0"
+
+ingestion:
+  encoding: "utf-8"
